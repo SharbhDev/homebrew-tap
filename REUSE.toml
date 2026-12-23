@@ -1,0 +1,15 @@
+# Explicit REUSE 3.3 licensing map for homebrew-tap (zero bare '**' catch-all).
+version = 1
+SPDX-PackageName = "sharbh-homebrew-tap"
+SPDX-PackageSupplier = "Sarvex Jatasra <sarvex.jatasra@gmail.com>"
+SPDX-PackageDownloadLocation = "https://github.com/SharbhDev/homebrew-tap"
+
+[[annotations]]
+path = [
+  "Formula/**", "Casks/**", "README.md",
+  "LICENSE", "LICENSES/**", "NOTICE", "DCO", "TRADEMARKS.md", "SECURITY.md", "REUSE.toml",
+  ".github/**", ".srx/**"
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Sarvex Jatasra <sarvex.jatasra@gmail.com>"
+SPDX-License-Identifier = "Apache-2.0"

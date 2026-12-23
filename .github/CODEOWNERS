@@ -1,0 +1,12 @@
+# Path-locked governance, licensing, and tap manifest owners.
+* @sarvex
+/.github/ @sarvex
+/Formula/ @sarvex
+/Casks/ @sarvex
+/LICENSE @sarvex
+/NOTICE @sarvex
+/DCO @sarvex
+/TRADEMARKS.md @sarvex
+/REUSE.toml @sarvex
+/SECURITY.md @sarvex
+/.srx/allowed_signers @sarvex
